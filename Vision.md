@@ -1,0 +1,1 @@
+The vision for this project is to create a straightforward and intuitive application for generating bar and pie graphs through my custom-build module testgraphifyjs. Aimed at users of all skill levels, the application will simplify data visualization, allowing for easy creation, customization, and download of graphs for various display purposes. 
